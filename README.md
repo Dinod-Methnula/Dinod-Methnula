@@ -210,14 +210,6 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 
 <br />
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution City" width="100%" />
-
-<br />
-
-<img src="https://raw.githubusercontent.com/Dinod-Methnula/Dinod-Methnula/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
-
-<br />
-
 [![Activity graph](https://dulabot.dulatunnel.com/gh-activity/graph?username=Dinod-Methnula&bg_color=09090f&color=c4b5fd&line=6366f1&point=22d3ee&area=true&area_color=4c1d95&hide_border=true&custom_title=ACTIVITY%20STREAM)](https://github.com/Dinod-Methnula)
 
 </div>
