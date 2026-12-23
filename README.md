@@ -4,7 +4,7 @@
 
 # DM / DINOD METHNULA
 
-### STUDENT DEVELOPER · BOTS · AUTOMATION · EMBEDDED
+<a href="https://github.com/Dinod-Methnula"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=STUDENT+DEVELOPER+%C2%B7+BOTS+%26+AUTOMATION;SINHALA+AI+COMPANIONS+%26+STUDY+SUITES;MTPROTO+SYSTEMS+%26+RTMPS+STREAMING;FULL-STACK+WEB+%26+EMBEDDED+PROJECTS" alt="Typing SVG" /></a>
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@Dinod__x9-6366f1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Dinod_x9)
 [![Channel](https://img.shields.io/badge/CHANNEL-@xDevOfficial-8b5cf6?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xDevOfficial)
@@ -17,6 +17,7 @@
 -->
 <img src="https://img.shields.io/github/followers/Dinod-Methnula?style=for-the-badge&label=FOLLOWERS&color=312e81&labelColor=09090f" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/Dinod-Methnula?style=for-the-badge&label=TOTAL%20STARS&color=4c1d95&labelColor=09090f" alt="Total GitHub stars" />
+<img src="https://komarev.com/ghpvc/?username=Dinod-Methnula&style=for-the-badge&color=6366f1&labelColor=09090f&label=PROFILE%20VIEWS" alt="Profile views" />
 
 </div>
 
@@ -196,12 +197,24 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 
 <div align="center">
 
+<img src="https://dulabot.dulatunnel.com/gh-fleet/" alt="Live Bot Fleet Telemetry" width="100%" />
+
+<br /><br />
+
 <img height="170" src="https://dulabot.dulatunnel.com/gh-stats/?username=Dinod-Methnula&show_icons=true&hide_border=true&rank_icon=github&bg_color=09090f&title_color=a78bfa&icon_color=6366f1&text_color=e2e8f0&include_all_commits=true&count_private=true" alt="GitHub statistics" />
 <img height="170" src="https://dulabot.dulatunnel.com/gh-stats/top-langs/?username=Dinod-Methnula&layout=compact&hide_border=true&bg_color=09090f&title_color=a78bfa&text_color=e2e8f0&langs_count=8&size_weight=0.5&count_weight=0.5" alt="Top languages" />
 
 <br />
 
 <img src="https://streak-stats.demolab.com?user=Dinod-Methnula&theme=dark&hide_border=true&background=09090F&ring=6366F1&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="Contribution streak" />
+
+<br />
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution City" width="100%" />
+
+<br />
+
+<img src="https://raw.githubusercontent.com/Dinod-Methnula/Dinod-Methnula/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 <br />
 
