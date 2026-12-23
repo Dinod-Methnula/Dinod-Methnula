@@ -205,7 +205,7 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 
 <br />
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Dinod-Methnula&bg_color=09090f&color=c4b5fd&line=6366f1&point=22d3ee&area=true&area_color=4c1d95&hide_border=true&custom_title=ACTIVITY%20STREAM)](https://github.com/Dinod-Methnula)
+[![Activity graph](https://dulabot.dulatunnel.com/gh-activity/graph?username=Dinod-Methnula&bg_color=09090f&color=c4b5fd&line=6366f1&point=22d3ee&area=true&area_color=4c1d95&hide_border=true&custom_title=ACTIVITY%20STREAM)](https://github.com/Dinod-Methnula)
 
 </div>
 
