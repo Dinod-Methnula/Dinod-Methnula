@@ -1,0 +1,65 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated cyber indigo and violet signal banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090f"/>
+      <stop offset="50%" stop-color="#111022"/>
+      <stop offset="100%" stop-color="#09090f"/>
+    </linearGradient>
+    <linearGradient id="sigA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#6366f1" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sigB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="120" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="120" rx="12" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="11.25" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Subtle baseline -->
+  <line x1="28" y1="60" x2="1172" y2="60" stroke="#4f46e5" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+
+  <!-- Secondary ambient wave -->
+  <path d="M0 60 C 120 26, 220 94, 340 60 C 460 26, 560 94, 680 60 C 800 26, 900 94, 1020 60 C 1100 38, 1150 72, 1200 60"
+        stroke="url(#sigB)" stroke-width="2" fill="none">
+    <animate attributeName="stroke-opacity" values="0.35;0.75;0.35" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Primary electric telemetry pulse -->
+  <path d="M0 60 L 180 60 L 210 60 L 228 32 L 246 88 L 266 18 L 286 96 L 304 60 L 420 60 L 470 60 L 490 42 L 508 78 L 526 60 L 660 60 L 690 60 L 708 24 L 728 94 L 748 34 L 766 74 L 784 60 L 920 60 L 965 60 L 982 40 L 1002 82 L 1020 60 L 1200 60"
+        stroke="url(#sigA)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#glow)" stroke-dasharray="280 920">
+    <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="3.8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Scanning vertical beam -->
+  <rect x="0" y="1" width="90" height="118" fill="#8b5cf6" opacity="0.06">
+    <animate attributeName="x" from="-90" to="1200" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Left label -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">
+    <circle cx="34" cy="24" r="3.5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="28" fill="#c4b5fd">SIGNAL // ONLINE</text>
+    <text x="1166" y="28" text-anchor="end" fill="#94a3b8">BOTS · AUTOMATION · EMBEDDED</text>
+  </g>
+</svg>
