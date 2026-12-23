@@ -109,9 +109,9 @@ A curated catalog of Dinod Methnula's bots, web platforms, and repositories. Pri
 
 - **Telegram:** [@Dinod_x9](https://t.me/Dinod_x9)
 - **Channel:** [@xDevOfficial](https://t.me/xDevOfficial)
+- **Email:** [dinodmethnula184@gmail.com](mailto:dinodmethnula184@gmail.com)
 - **GitHub:** [github.com/Dinod-Methnula](https://github.com/Dinod-Methnula)
 <!-- Optional: uncomment and fill in when ready
 - **Portfolio:** https://your-site.example
-- **Email:** you@example.com
 - **X / Twitter:** https://x.com/yourhandle
 -->

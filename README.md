@@ -10,10 +10,10 @@
 [![Channel](https://img.shields.io/badge/CHANNEL-@xDevOfficial-8b5cf6?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xDevOfficial)
 [![Portfolio](https://img.shields.io/badge/PROJECTS-19%20INDEXED-1e1b4b?style=for-the-badge&logo=github&logoColor=c4b5fd)](PORTFOLIO.md)
 [![GitHub](https://img.shields.io/badge/GITHUB-@Dinod--Methnula-09090f?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/Dinod-Methnula)
+[![Email](https://img.shields.io/badge/EMAIL-dinodmethnula184@gmail.com-4f46e5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinodmethnula184@gmail.com)
 <!-- Optional socials — uncomment and replace when ready:
 [![Website](https://img.shields.io/badge/PORTFOLIO-your--site.com-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-site.com)
 [![X](https://img.shields.io/badge/X-@yourhandle-1e1b4b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yourhandle)
-[![Email](https://img.shields.io/badge/EMAIL-you@example.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
 -->
 <img src="https://img.shields.io/github/followers/Dinod-Methnula?style=for-the-badge&label=FOLLOWERS&color=312e81&labelColor=09090f" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/Dinod-Methnula?style=for-the-badge&label=TOTAL%20STARS&color=4c1d95&labelColor=09090f" alt="Total GitHub stars" />
@@ -222,7 +222,7 @@ If you want to talk bots, automation, embedded projects, or open-source collabor
 
 <div align="center">
 
-[**Telegram** @Dinod_x9](https://t.me/Dinod_x9) · [**Channel** @xDevOfficial](https://t.me/xDevOfficial) · [**GitHub** @Dinod-Methnula](https://github.com/Dinod-Methnula)
+[**Telegram** @Dinod_x9](https://t.me/Dinod_x9) · [**Channel** @xDevOfficial](https://t.me/xDevOfficial) · [**Email** dinodmethnula184@gmail.com](mailto:dinodmethnula184@gmail.com) · [**GitHub** @Dinod-Methnula](https://github.com/Dinod-Methnula)
 
 </div>
 
