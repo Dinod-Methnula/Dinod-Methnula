@@ -8,7 +8,7 @@
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@Dinod__x9-6366f1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Dinod_x9)
 [![Channel](https://img.shields.io/badge/CHANNEL-@xDevOfficial-8b5cf6?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xDevOfficial)
-[![Portfolio](https://img.shields.io/badge/PROJECTS-INDEX-1e1b4b?style=for-the-badge&logo=github&logoColor=c4b5fd)](PORTFOLIO.md)
+[![Portfolio](https://img.shields.io/badge/BOTS_&_PROJECTS-INDEX-1e1b4b?style=for-the-badge&logo=github&logoColor=c4b5fd)](PORTFOLIO.md)
 [![GitHub](https://img.shields.io/badge/GITHUB-@Dinod--Methnula-09090f?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/Dinod-Methnula)
 <!-- Optional socials — uncomment and replace when ready:
 [![Website](https://img.shields.io/badge/PORTFOLIO-your--site.com-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-site.com)
@@ -30,9 +30,9 @@
 
 </div>
 
-> Student developer from Sri Lanka building Telegram bots, content automation pipelines, media streaming tools, and embedded electronics projects.
+> Student developer from Sri Lanka building AI Telegram bots, live media streaming engines, automation tools, and embedded electronics projects.
 
-`TELEGRAM BOTS` · `AUTOMATION` · `MEDIA PIPELINES` · `NODE.JS & PYTHON` · `EMBEDDED SYSTEMS`
+`AI STUDY BOTS` · `TELEGRAM BOTS` · `RTMP STREAMING` · `PYTHON & NODE.JS` · `EMBEDDED SYSTEMS`
 
 ---
 
@@ -41,16 +41,16 @@
 # BUILDING PRACTICAL
 # BOTS & AUTOMATION.
 
-I am **Dinod Methnula**, a student developer from **Sri Lanka**. I build real-world bots, automation dashboards, media streaming pipelines, browser extensions, and embedded hardware projects.
+I am **Dinod Methnula**, a student developer from **Sri Lanka**. I build Telegram bots, AI study companions, live video/audio streaming engines, automation utilities, and embedded hardware projects.
 
-My work focuses on turning repetitive workflows into clean, reliable systems — from Telegram voice-chat and utility bots to multi-channel publishing engines and hardware experiments.
+Most of my production bots are kept **private** while active — you can find highlights below and explore my open-source repositories synced straight from GitHub.
 
 ```python
 class DinodMethnula:
     location = "Sri Lanka"
     role = "Student Developer"
-    focus = ["Telegram Bots", "Automation", "Media Pipelines", "Embedded"]
-    stack = ["Python", "JavaScript", "TypeScript", "Node.js"]
+    focus = ["Telegram Bots", "AI Assistants", "RTMP Streaming", "Embedded"]
+    stack = ["Python", "JavaScript", "TypeScript", "Node.js", "FFmpeg"]
     principle = "Ship things that work. Automate the boring parts."
 ```
 
@@ -58,11 +58,11 @@ class DinodMethnula:
 
 | Index | Capability | What I Build |
 | :---: | :---: | :--- |
-| `01` | **Telegram Bots** | Music & radio voice-chat bots, utility tools, and bulk automation bots with Pyrogram & PyTgCalls. |
-| `02` | **Automation Systems** | Multi-channel discovery, deduplication, and publishing pipelines powered by Node.js and cron/actions. |
-| `03` | **Media Pipelines** | Video/audio downloading, trimming, transcoding, and streaming workflows using FFmpeg & yt-dlp. |
-| `04` | **Browser Extensions** | Chrome Manifest V3 companions for one-click capture, cookie sync, and live tab publishing. |
-| `05` | **Networking & Ops** | Linux VPS services, systemd daemons, SSH tunnels, and proxy/VLESS deployment setups. |
+| `01` | **AI & Study Bots** | Sinhala-first conversational AI companions, voice personas, and A/L study assistants on Telegram. |
+| `02` | **Live Streaming Engines** | Ban-free RTMP/RTMPS movie & music broadcasting with seek, quality selection, and queueing. |
+| `03` | **Voice-Chat Bots** | High-quality Telegram VC audio/video playback powered by Kurigram/Pyrogram & PyTgCalls. |
+| `04` | **Automation Utilities** | Bulk message editors, tagging tools, and workflow bots that cut repetitive manual tasks. |
+| `05` | **Networking & Ops** | Linux VPS services, systemd/PM2 daemons, SSH tunnels, and proxy/VLESS deployment setups. |
 | `06` | **Embedded Projects** | Microcontroller experiments, hardware prototyping, and sensor-driven builds. |
 
 <div align="center">
@@ -73,48 +73,69 @@ class DinodMethnula:
 
 ---
 
-## SELECTED WORK
+## MY BOTS & SELECTED WORK
 
-### FLAGSHIP / 01
+<sub>Private builds are showcased here for overview only — source code remains private.</sub>
+
+### PRIVATE BUILD / 01
 
 <div align="center">
 
-# QUIZZYGRAM · DOZZ NETWORK
+# SADUNI
 
-`NODE.JS` · `CHROME EXTENSION (MV3)` · `CLOUDINARY` · `YT-DLP & FFMPEG`
+`PRIVATE` · `TELEGRAM AI BOT` · `SINHALA NLP` · `VOICE PERSONAS`
 
 </div>
 
-An end-to-end automation dashboard and companion Chrome extension managing a multi-channel educational network (`DozZ Lab`, `DozZ Byte`, `DozZ Era`, `DozZ Vibe`, `DozZ Mind`). Features per-channel creator discovery, deduplication indexing, automated video trimming, cloud media hosting, and one-click publishing.
+Your sweet & witty A/L study buddy — delivering non-stop Sinhala chat, interactive A/L study help, and multi-persona voice responses straight inside Telegram.
 
-### FLAGSHIP / 02
+### PRIVATE BUILD / 02
 
 <div align="center">
 
-# HASIIMUSICBOT & MEDIA AUTOMATION
+# STUDY BUDDY
 
-`PYTHON` · `PYROGRAM` · `PYTGCALLS` · `FFMPEG`
+`PRIVATE` · `AI ASSISTANT` · `EDUCATION` · `TELEGRAM BOT`
 
 </div>
 
-High-quality Telegram voice-chat streaming and automation tooling — supporting music/radio playback, queue controls, multi-language UX, and live source resolution across custom bots including [**HasiiMusicBot**](https://github.com/Dinod-Methnula/HasiiMusicBot) and **MovieStreamBot**.
+A focused student assistant bot designed for fast Q&A, structured revision, and everyday study support.
 
-### FLAGSHIP / 03
+### PRIVATE BUILD / 03
 
 <div align="center">
 
-# BULK CAPTION CHANGER BOT
+# MOVIESTREAMBOT
 
-`PYTHON` · `TELEGRAM BOT` · `OPEN SOURCE`
+`PRIVATE` · `PYTHON` · `FFMPEG` · `RTMP / RTMPS`
 
 </div>
 
-A lightweight Telegram bot built to batch-update captions across queued media messages cleanly and reliably — saving hours of manual editing.
+A ban-free Telegram movie streaming bot broadcasting full-length movies, TV shows, and live video directly into channels & groups via an optimized FFmpeg RTMPS engine — with multi-source resolution (`yt-dlp`, HLS, direct HTTP, Telegram media), seek & resolution controls (`360p–1080p`), dynamic queueing, and live status cards.
+
+### PRIVATE BUILD / 04
 
 <div align="center">
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPO-bulk--caption--changer--t--bot-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot)
+# DINOMUSICBOT
+
+`PRIVATE` · `PYTHON` · `KURIGRAM` · `PYTGCALLS` · `FFMPEG`
+
+</div>
+
+A high-performance Telegram voice-chat and RTMP live-stream music & video player with automated stream setup, crisp audio/video playback, and queue management.
+
+### MORE BOTS
+
+| Bot / Project | Visibility | Stack | Summary |
+| :--- | :---: | :---: | :--- |
+| **EverTagBot** | `Private` | `Telegram Bot` | Private Telegram tagging & group utility bot. |
+| [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Public` | `Python` | Batch-update captions across queued Telegram media messages. |
+
+<div align="center">
+
 [![Full Portfolio](https://img.shields.io/badge/OPEN-PORTFOLIO.md-8b5cf6?style=for-the-badge&logo=readthedocs&logoColor=white)](PORTFOLIO.md)
+[![Telegram Channel](https://img.shields.io/badge/UPDATES-@xDevOfficial-6366f1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xDevOfficial)
 
 </div>
 
@@ -130,7 +151,6 @@ A lightweight Telegram bot built to batch-update captions across queued media me
 | :--- | :---: | :--- | :---: | :---: | :---: |
 | [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Original` | — | `Python` | 0 | `2026-06-06` |
 | [**AntigravityAccounts**](https://github.com/Dinod-Methnula/AntigravityAccounts) | `Fork` | added remote host support | `TypeScript` | 0 | `2026-11-05` |
-| [**HasiiMusicBot**](https://github.com/Dinod-Methnula/HasiiMusicBot) | `Fork` | An advanced Telegram Music Bot written in Python. Experience high-quality audio streaming, Y... | `—` | 0 | `2026-08-17` |
 | [**V2ray-VLESS-h**](https://github.com/Dinod-Methnula/V2ray-VLESS-h) | `Fork` | 🔥Host your free own v2ray(vless protocol) server in heroku🔥 | `—` | 0 | `2023-10-08` |
 | [**livgrambot**](https://github.com/Dinod-Methnula/livgrambot) | `Fork` | You will recieve and you can react anonymously through this bot [telegram bot] | `—` | 0 | `2022-03-27` |
 
@@ -143,8 +163,8 @@ A lightweight Telegram bot built to batch-update captions across queued media me
 # WHAT I AM
 # BUILDING NOW.
 
-- Scaling multi-channel content automation pipelines and smarter topic classification
-- Hardening Telegram bots with cleaner streaming, error handling, and deployment tooling
+- Expanding **Saduni** and **Study Buddy** with smarter Sinhala study workflows and voice features
+- Optimizing RTMP/RTMPS stability and playback controls in **MovieStreamBot** & **DinoMusicBot**
 - Exploring embedded microcontroller builds and hardware-software integrations
 
 ## SYSTEM ACTIVITY

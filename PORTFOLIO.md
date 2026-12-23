@@ -1,32 +1,33 @@
-# Portfolio & Project Index — Dinod Methnula
+# Bots & Project Index — Dinod Methnula
 
-`BOTS · AUTOMATION · EMBEDDED · MEDIA PIPELINES`
+`AI STUDY BOTS · TELEGRAM BOTS · RTMP STREAMING · AUTOMATION · EMBEDDED`
 
-A curated index of public GitHub repositories and selected builds. Private repositories and internal production configs are intentionally excluded.
+A curated index of Dinod Methnula's bots and projects. Private builds are listed for overview only — source code, configs, and deployment details remain private.
 
 ---
 
-## Featured Builds
+## Private Bot Builds
 
-### 01 · QuizzyGram & DozZ Content Network
-- **Focus:** Multi-channel educational content automation & publishing dashboard
-- **Stack:** Node.js, Express, Cloudinary, yt-dlp, FFmpeg, Chrome Extension (MV3)
-- **What it does:** Discovers, filters, transforms, and publishes short-form videos and illustrated articles across topic-specific channels with deduplication and per-channel profiles.
+### 01 · Saduni (`Private`)
+- **Focus:** Sweet & witty A/L study buddy — Sinhala conversational AI & study help
+- **Highlights:** Non-stop Sinhala chat, study assistance, and multi-persona voice responses inside Telegram.
 
-### 02 · HasiiMusicBot
-- **Focus:** Telegram voice-chat music & radio streaming bot
-- **Stack:** Python, Pyrogram, PyTgCalls
-- **Repo:** [Dinod-Methnula/HasiiMusicBot](https://github.com/Dinod-Methnula/HasiiMusicBot) *(fork & customized deployment)*
+### 02 · Study Buddy (`Private`)
+- **Focus:** AI-powered student assistant bot
+- **Highlights:** Quick Q&A, structured revision, and everyday study support.
 
-### 03 · MovieStreamBot
-- **Focus:** Automated media resolver & streaming utility
-- **Stack:** Python, Asyncio, FFmpeg
-- **Notes:** Stream resolution, live playback controls, and queue/pipeline automation. *(Edit or remove this entry if you prefer keeping it private.)*
+### 03 · MovieStreamBot (`Private`)
+- **Focus:** Ban-free Telegram Movie Streaming Bot (RTMP / RTMPS Engine)
+- **Stack:** Python, FFmpeg, `yt-dlp`
+- **Highlights:** Multi-source streaming (Telegram media, direct HTTP, HLS `.m3u8`, web video resolution), fast-forward/rewind/seek controls, `360p–1080p` quality selection, dynamic queueing, and live status cards.
 
-### 04 · bulk-caption-changer-t-bot
-- **Focus:** Telegram bulk message caption editor bot
-- **Stack:** Python
-- **Repo:** [Dinod-Methnula/bulk-caption-changer-t-bot](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot)
+### 04 · DinoMusicBot (`Private`)
+- **Focus:** Telegram Voice Chat & RTMP Live Stream Player
+- **Stack:** Python, Kurigram (Pyrogram), PyTgCalls, `yt-dlp`, FFmpeg
+- **Highlights:** Audio/video playback for Telegram voice chats and channel/group RTMP live streams with queue management and automated stream startup.
+
+### 05 · EverTagBot (`Private`)
+- **Focus:** Telegram tagging & group utility bot.
 
 ---
 
@@ -36,7 +37,6 @@ A curated index of public GitHub repositories and selected builds. Private repos
 | :--- | :---: | :---: | :--- |
 | [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Original` | `Python` | Telegram bulk caption automation bot |
 | [**AntigravityAccounts**](https://github.com/Dinod-Methnula/AntigravityAccounts) | `Fork` | `TypeScript` | Added remote host support |
-| [**HasiiMusicBot**](https://github.com/Dinod-Methnula/HasiiMusicBot) | `Fork` | `Python` | Telegram music bot (Pyrogram + PyTgCalls) |
 | [**V2ray-VLESS-h**](https://github.com/Dinod-Methnula/V2ray-VLESS-h) | `Fork` | — | V2Ray VLESS server deployment template |
 | [**livgrambot**](https://github.com/Dinod-Methnula/livgrambot) | `Fork` | — | Anonymous feedback & reaction Telegram bot |
 

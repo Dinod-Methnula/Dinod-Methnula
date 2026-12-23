@@ -15,6 +15,7 @@ README_PATH = Path(__file__).resolve().parent.parent / "README.md"
 START_MARKER = "<!-- PROJECTS:START -->"
 END_MARKER = "<!-- PROJECTS:END -->"
 MAX_REPOS = 20
+EXCLUDED_REPOS = {"hasiimusicbot"}
 
 
 def fetch_repos(username: str) -> list[dict]:
@@ -36,7 +37,9 @@ def fetch_repos(username: str) -> list[dict]:
 
     repos = [
         r for r in data
-        if r.get("name", "").lower() != username.lower() and not r.get("archived")
+        if r.get("name", "").lower() != username.lower()
+        and r.get("name", "").lower() not in EXCLUDED_REPOS
+        and not r.get("archived")
     ]
     repos.sort(
         key=lambda r: (not bool(r.get("fork")), r.get("stargazers_count", 0), r.get("pushed_at", "")),
