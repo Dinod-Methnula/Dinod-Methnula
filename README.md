@@ -196,8 +196,8 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinod-Methnula&show_icons=true&hide_border=true&rank_icon=github&bg_color=09090f&title_color=a78bfa&icon_color=6366f1&text_color=e2e8f0&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinod-Methnula&layout=compact&hide_border=true&bg_color=09090f&title_color=a78bfa&text_color=e2e8f0&langs_count=8" alt="Top languages" />
+<img height="170" src="https://dulabot.dulatunnel.com/gh-stats/?username=Dinod-Methnula&show_icons=true&hide_border=true&rank_icon=github&bg_color=09090f&title_color=a78bfa&icon_color=6366f1&text_color=e2e8f0&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+<img height="170" src="https://dulabot.dulatunnel.com/gh-stats/top-langs/?username=Dinod-Methnula&layout=compact&hide_border=true&bg_color=09090f&title_color=a78bfa&text_color=e2e8f0&langs_count=8&size_weight=0.5&count_weight=0.5" alt="Top languages" />
 
 <br />
 
