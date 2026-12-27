@@ -16,8 +16,8 @@
 [![X](https://img.shields.io/badge/X-@yourhandle-1e1b4b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yourhandle)
 -->
 <!-- STATS_BADGES:START -->
-<a href="https://github.com/Dinod-Methnula?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-0-312e81?style=for-the-badge&labelColor=09090f" alt="GitHub followers" /></a>
-<a href="https://github.com/Dinod-Methnula?tab=repositories"><img src="https://img.shields.io/badge/TOTAL%20STARS-0-4c1d95?style=for-the-badge&labelColor=09090f" alt="Total GitHub stars" /></a>
+<a href="https://github.com/Dinod-Methnula?tab=followers"><img src="./assets/badge-followers.svg" alt="GitHub followers" /></a>
+<a href="https://github.com/Dinod-Methnula?tab=repositories"><img src="./assets/badge-stars.svg" alt="Total GitHub stars" /></a>
 <!-- STATS_BADGES:END -->
 <img src="https://komarev.com/ghpvc/?username=Dinod-Methnula&style=for-the-badge&color=6366f1&labelColor=09090f&label=PROFILE%20VIEWS" alt="Profile views" />
 

@@ -33,12 +33,12 @@ jobs:
 
       - name: Commit changes if updated
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md assets/badge-followers.svg assets/badge-stars.svg; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/badge-followers.svg assets/badge-stars.svg
           git commit -m "chore: auto-sync public repositories index"
           git push

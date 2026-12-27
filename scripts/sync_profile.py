@@ -14,6 +14,7 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "Dinod-Methnula")
 README_PATH = Path(__file__).resolve().parent.parent / "README.md"
 START_MARKER = "<!-- PROJECTS:START -->"
 END_MARKER = "<!-- PROJECTS:END -->"
+ASSETS_DIR = Path(__file__).resolve().parent.parent / "assets"
 BADGES_START = "<!-- STATS_BADGES:START -->"
 BADGES_END = "<!-- STATS_BADGES:END -->"
 MAX_REPOS = 20
@@ -41,10 +42,38 @@ def fetch_user_stats(username: str) -> tuple[int, int]:
     return followers, total_stars
 
 
+def _render_badge_svg(label: str, value: str, value_color: str, label_color: str = "#09090f") -> str:
+    label_w = max(72, len(label) * 8 + 26)
+    val_w = max(34, len(value) * 9 + 20)
+    total_w = label_w + val_w
+    label_x = label_w / 2
+    val_x = label_w + val_w / 2
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" role="img" aria-label="{label}: {value}">'
+        f'<title>{label}: {value}</title>'
+        f'<g shape-rendering="crispEdges">'
+        f'<rect width="{label_w}" height="28" fill="{label_color}"/>'
+        f'<rect x="{label_w}" width="{val_w}" height="28" fill="{value_color}"/>'
+        f'</g>'
+        f'<g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" '
+        f'text-rendering="geometricPrecision" font-size="100">'
+        f'<text transform="scale(.1)" x="{label_x * 10:.0f}" y="175" letter-spacing="8">{label}</text>'
+        f'<text transform="scale(.1)" x="{val_x * 10:.0f}" y="175" font-weight="bold">{value}</text>'
+        f'</g></svg>\n'
+    )
+
+
 def build_stats_badges(username: str, followers: int, total_stars: int) -> str:
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    (ASSETS_DIR / "badge-followers.svg").write_text(
+        _render_badge_svg("FOLLOWERS", str(followers), "#312e81"), encoding="utf-8"
+    )
+    (ASSETS_DIR / "badge-stars.svg").write_text(
+        _render_badge_svg("TOTAL STARS", str(total_stars), "#4c1d95"), encoding="utf-8"
+    )
     return "\n".join([
-        f'<a href="https://github.com/{username}?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-{followers}-312e81?style=for-the-badge&labelColor=09090f" alt="GitHub followers" /></a>',
-        f'<a href="https://github.com/{username}?tab=repositories"><img src="https://img.shields.io/badge/TOTAL%20STARS-{total_stars}-4c1d95?style=for-the-badge&labelColor=09090f" alt="Total GitHub stars" /></a>',
+        f'<a href="https://github.com/{username}?tab=followers"><img src="./assets/badge-followers.svg" alt="GitHub followers" /></a>',
+        f'<a href="https://github.com/{username}?tab=repositories"><img src="./assets/badge-stars.svg" alt="Total GitHub stars" /></a>',
     ])
 
 
