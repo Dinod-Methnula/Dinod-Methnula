@@ -174,10 +174,12 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 
 | Repository | Type | Description | Language | Stars | Updated |
 | :--- | :---: | :--- | :---: | :---: | :---: |
-| [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Original` | Telegram bulk caption automation bot | `Python` | 0 | `2026-06-06` |
+| [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Original` | — | `Python` | 0 | `2026-06-06` |
+| [**AyuGramDesktop**](https://github.com/Dinod-Methnula/AyuGramDesktop) | `Fork` | Desktop Telegram client with good customization and Ghost mode. | `—` | 0 | `2026-12-25` |
+| [**github-readme-stats**](https://github.com/Dinod-Methnula/github-readme-stats) | `Fork` | :zap: Dynamically generated stats for your github readmes | `—` | 0 | `2026-12-11` |
 | [**AntigravityAccounts**](https://github.com/Dinod-Methnula/AntigravityAccounts) | `Fork` | added remote host support | `TypeScript` | 0 | `2026-11-05` |
-| [**V2ray-VLESS-h**](https://github.com/Dinod-Methnula/V2ray-VLESS-h) | `Fork` | Host your free own v2ray(vless protocol) server in heroku | `—` | 0 | `2023-10-08` |
-| [**livgrambot**](https://github.com/Dinod-Methnula/livgrambot) | `Fork` | You will receive and you can react anonymously through this bot [telegram bot] | `—` | 0 | `2022-03-27` |
+| [**V2ray-VLESS-h**](https://github.com/Dinod-Methnula/V2ray-VLESS-h) | `Fork` | 🔥Host your free own v2ray(vless protocol) server in heroku🔥 | `—` | 0 | `2023-10-08` |
+| [**livgrambot**](https://github.com/Dinod-Methnula/livgrambot) | `Fork` | You will recieve and you can react anonymously through this bot [telegram bot] | `—` | 0 | `2022-03-27` |
 
 <!-- PROJECTS:END -->
 
