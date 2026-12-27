@@ -15,8 +15,10 @@
 [![Website](https://img.shields.io/badge/PORTFOLIO-your--site.com-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-site.com)
 [![X](https://img.shields.io/badge/X-@yourhandle-1e1b4b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yourhandle)
 -->
-<img src="https://img.shields.io/github/followers/Dinod-Methnula?style=for-the-badge&label=FOLLOWERS&color=312e81&labelColor=09090f" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/Dinod-Methnula?style=for-the-badge&label=TOTAL%20STARS&color=4c1d95&labelColor=09090f" alt="Total GitHub stars" />
+<!-- STATS_BADGES:START -->
+<a href="https://github.com/Dinod-Methnula?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-0-312e81?style=for-the-badge&labelColor=09090f" alt="GitHub followers" /></a>
+<a href="https://github.com/Dinod-Methnula?tab=repositories"><img src="https://img.shields.io/badge/TOTAL%20STARS-0-4c1d95?style=for-the-badge&labelColor=09090f" alt="Total GitHub stars" /></a>
+<!-- STATS_BADGES:END -->
 <img src="https://komarev.com/ghpvc/?username=Dinod-Methnula&style=for-the-badge&color=6366f1&labelColor=09090f&label=PROFILE%20VIEWS" alt="Profile views" />
 
 </div>
@@ -175,7 +177,7 @@ Web management dashboard, storefront, and Telegram bot (plus MTProto variant) au
 | Repository | Type | Description | Language | Stars | Updated |
 | :--- | :---: | :--- | :---: | :---: | :---: |
 | [**bulk-caption-changer-t-bot**](https://github.com/Dinod-Methnula/bulk-caption-changer-t-bot) | `Original` | — | `Python` | 0 | `2026-06-06` |
-| [**AyuGramDesktop**](https://github.com/Dinod-Methnula/AyuGramDesktop) | `Fork` | Desktop Telegram client with good customization and Ghost mode. | `—` | 0 | `2026-12-25` |
+| [**AyuGramDesktop**](https://github.com/Dinod-Methnula/AyuGramDesktop) | `Fork` | Desktop Telegram client with good customization and Ghost mode. | `—` | 0 | `2026-12-27` |
 | [**github-readme-stats**](https://github.com/Dinod-Methnula/github-readme-stats) | `Fork` | :zap: Dynamically generated stats for your github readmes | `—` | 0 | `2026-12-11` |
 | [**AntigravityAccounts**](https://github.com/Dinod-Methnula/AntigravityAccounts) | `Fork` | added remote host support | `TypeScript` | 0 | `2026-11-05` |
 | [**V2ray-VLESS-h**](https://github.com/Dinod-Methnula/V2ray-VLESS-h) | `Fork` | 🔥Host your free own v2ray(vless protocol) server in heroku🔥 | `—` | 0 | `2023-10-08` |
